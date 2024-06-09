@@ -18,3 +18,10 @@
      
 
 ## `Feature-based approach`
+
+<div align="center">
+
+![Untitled Diagram drawio (1)](https://github.com/devrath/RunTracer/assets/1456191/fa936e86-3463-4e66-9698-b14ce607006b)
+
+</div>
+
