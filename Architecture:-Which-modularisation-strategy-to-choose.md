@@ -25,3 +25,7 @@
 
 </div>
 
+* CORE-LAYER
+  * Every layer of the core module is allowed to be accessed with the corresponding layers of the feature modules.
+  * Say the `Core-Presentation` layer can be allowed to be accessed by `Feature-1-Presentation`, `Feature-2-Presentation`, and so on.
+  * Similarly for `Core-Domain` and `Core-Data` and so on.
