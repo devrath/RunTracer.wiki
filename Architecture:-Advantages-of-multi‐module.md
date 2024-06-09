@@ -1,9 +1,9 @@
 ## `5 main principles`
-### `Separation of concerns`
+### 1️⃣ `Separation of concerns`
 * We know that there is a dependency on the `presentation-layer` & `data-layer` to `domain-layer` but there is no dependency on `domain-layer` to other layers, Thus `domain-layer` is independent.
 * In a single-module architecture, people could easily violate the rule but in multimodule architecture, it's hard to do so.  
 * Thus in multi-module architecture, we can enforce strict separation of concerns so that people won't accidentally violate the principles.
-### `Faster gradle builds`
+### 2️⃣ `Faster gradle builds`
 * Gradle has something called `incremental building` in which it builds just those files that have changed. 
 * `Example in single module` 📦 
   * If you make a small change like adding a `println()` statement on a file in the project that has just one `app` module, The gradle build is faster when compared to the changes of every file in the app module.
@@ -15,7 +15,7 @@
   * If the changes happen in the `presentation layer` only the `presentation layer` will be re-built. 
   * In a `multi-module` gradle needs to _**change the module that was altered**_ and also the _**change the module that used the module that got changed**_
   * Also there is less likely the `domain layer` would change.
-### `Helps to achieve low coupling & high cohesion`
+### 3️⃣ `Helps to achieve low coupling & high cohesion`
 * **LOW-COUPLING**
   * `Coupling` refers to how multiple modules talk to each other.
   * The less coupling the module has, The better it is.
@@ -26,10 +26,7 @@ layer is not coupled to any layers.
   * We need to avoid the `Waterfall changes` because changes in one module cause a lot of other modules to change.
 * **High-COHESION**
   * This means say a data layer accesses the database or HTTP client only for example.
-### `Easy to enforce guidelines and separation in a team`
-### `It supports dynamic modules and instant apps`
+### 4️⃣ `Easy to enforce guidelines and separation in a team`
+### 5️⃣ `It supports dynamic modules and instant apps`
 * Dynamic feature is just a module that can install dynamically at runtime.
-* Instant apps are similar to dynamic features, build like it lets you try a feature/module without installing it. 
-
-
-
+* Instant apps are similar to dynamic features, built like it lets you try a feature/module without installing it. 
