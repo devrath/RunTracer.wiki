@@ -1,3 +1,13 @@
+# `Strategy`
+* The more modular the code becomes, The more complex the code becomes.
+* The more modules you use, The more reusable these blocks are.
+## `Some pointers to choose the strategy`
+* How much do you benefit from being able to re-use the code base?
+* Do you plan to reuse some of your functionalities in other apps in the future?
+* Do you plan to migrate your app to the kotlin multi-platform in the future?
+* How many people will work on the project?
+
+# `Types of Approaches`
 ## `Layer-based Modularization`
 <div align="center">
 
