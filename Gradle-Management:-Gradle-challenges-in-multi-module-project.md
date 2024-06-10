@@ -8,3 +8,9 @@ There are 2 main challenges
 * Someone might miss some and might need to errors that are hard to spot.
 
 ## `Config Management`
+* Defining a custom gradle plugin for `android module` and `library module`
+* So it is easy to apply from a single place.
+* This would reduce the duplication of code across the modules and management becomes easier.
+
+## _**`SOLUTION`**_ 
+Have a single source of truth for dependency management so it is easy to manage the dependencies from one place.
