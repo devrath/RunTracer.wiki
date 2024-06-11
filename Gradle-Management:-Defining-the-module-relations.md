@@ -17,3 +17,18 @@
     * Here we isolate this layer because it can be changed in the future when we switch the service we are pointing
     * This is kept this way because we can re-sue this layer in another project if needed
   
+## `Feature layer`
+* The Feature layer has `3 main` module layers.
+  * `Presentation layer`
+    * The presentation layer contains `view` and `view-models`.
+    * It is connected to the `core-domain` layer.
+    * It is also connected to the domain of the feature.
+  * `Domain layer`
+    * It is not connected to any of the feature layers
+  * `Data layer`
+     * It is connected to `domain-core`
+     * It is connected to `data-core` (Try in the future to remove this)
+     * Also it is connected to the `domain` of the feature.
+
+
+
