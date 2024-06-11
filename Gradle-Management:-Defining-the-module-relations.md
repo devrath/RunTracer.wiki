@@ -14,6 +14,6 @@
   * `Data layer`
     * Here the core data can access the `android-device` and external sources of services
   * `Component layer`
-    * Here we isolate this layer because it can be changed in the future when we switch the service we are pointing to 
+    * Here we isolate this layer because it can be changed in the future when we switch the service we are pointing
     * This is kept this way because we can re-sue this layer in another project if needed
   
