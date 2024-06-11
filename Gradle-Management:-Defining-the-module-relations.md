@@ -1,1 +1,19 @@
 ![SystemSesignTracker drawio](https://github.com/devrath/RunTracer/assets/1456191/b0d2eeda-8705-495a-b0a9-ed2d70337f2e)
+
+# `Layers`
+## `Core layer`
+* The core layer has `3 main` module layers and optional `components` layers.
+* 3 main layers
+  * `Presentation layer`: The presentation layer has 2 sub-modules
+    * `Presentation-UI`
+    * `Presentation-Design-System`
+  * `Domain layer`
+    * We will access the domain layer outside many features that we build.
+    * We can imagine it is like `core-domain` is access to domain logic of core module in feature modules.
+    * We don't have to access the `core-data` in any of our feature modules
+  * `Data layer`
+    * Here the core data can access the `android-device` and external sources of services
+  * `Component layer`
+    * Here we isolate this layer because it can be changed in the future when we switch the service we are pointing to 
+    * This is kept this way because we can re-sue this layer in another project if needed
+  
