@@ -7,6 +7,7 @@
 * This `included module` is meant to `contain` the `gradle specific configuration`.
 * This module is also meant to be `consumed` by other `gradle-specific` files.
 * Here we will just put the configuration that is needed at compile time.
+* `included build` is just adding another gradle project to our project. So we can imagine an entire project with `app-modules`, and `individual-subModules` all together become one module, and `included build` becomes a separate project
 
 ## `How to differentiate between normal kotlin module and gradle specific module`
 * Say you have created a `build-logic` module in the application, Your `settings.gradle.kts` will look like this.
