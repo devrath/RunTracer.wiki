@@ -1,4 +1,3 @@
-## `Android Application Convention Plugin`
 * Here we can include Android application-level configuration.
 
 ### `Elements added here`
