@@ -59,6 +59,7 @@ private fun Project.configureKotlin() {
 }
 ```
 **`ProjectExt.kt`**
+
 This is to get access the the versionCatalog in android
 ```kotlin
 import org.gradle.api.Project
@@ -99,6 +100,7 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
 ```
 
 **build.gradle.kts**
+
 Register the plugin in the `build-logic` gradle level
 ```kotlin
 gradlePlugin {
