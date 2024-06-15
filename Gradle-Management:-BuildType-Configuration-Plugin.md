@@ -62,6 +62,7 @@ private fun BuildType.configureReleaseBuildType(
 
 **Apply in ApplicationConventionPlugin**
 
+```kotlin
 class AndroidApplicationConventionPlugin : Plugin<Project> {
 
     override fun apply(target: Project) {
@@ -80,3 +81,4 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
         }
     }
 }
+```
