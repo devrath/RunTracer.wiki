@@ -1,3 +1,17 @@
+**What we can replace**
+```kotlin
+buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+}
+```
+
+
 **Define buildtype file plugin**
 ```kotlin
 internal fun Project.configureBuildTypes(
