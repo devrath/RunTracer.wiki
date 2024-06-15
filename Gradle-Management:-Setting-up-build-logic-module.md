@@ -39,3 +39,6 @@ rootProject.name = "YourApp"
 include(":app")
 include(":auth:data")
 ```
+## `Difference between BuildSrc and BuildLogic`
+* `BuildSrc` --> Here say there are multiple plugins present, when one of them is applied all re-build
+* `BuildLogic` --> Here say there are multiple plugins present, when one of them is applied only that plugin is re-built
