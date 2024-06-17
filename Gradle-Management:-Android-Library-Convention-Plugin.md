@@ -13,6 +13,7 @@ dependencies {
     implementation(projects.core.data)
 }
 ```
+
 * Define `AndroidLibraryConventionPlugin`
 ```kotlin
 class AndroidLibraryConventionPlugin : Plugin<Project> {
