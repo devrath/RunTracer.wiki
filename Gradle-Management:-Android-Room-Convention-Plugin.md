@@ -1,4 +1,5 @@
-Add the plugin below and register it 
+* Add the plugin below and register it 
+* We add this to the database module
 ```kotlin
 class AndroidRoomConventionPlugin : Plugin<Project> {
 
