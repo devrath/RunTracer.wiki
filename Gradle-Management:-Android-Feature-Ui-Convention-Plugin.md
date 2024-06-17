@@ -27,3 +27,4 @@ class AndroidFeatureUiConventionPlugin: Plugin<Project> {
     }
 }
 ```
+* Finally register it and apply in feature of presentation modules
