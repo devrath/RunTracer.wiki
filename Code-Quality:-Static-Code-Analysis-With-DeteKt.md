@@ -27,5 +27,5 @@ plugins {
 ## `How to run the plugin`
 * In the terminal run the below command
 ```kotlin
-.\gradlew detekt
+./gradlew detekt
 ```
