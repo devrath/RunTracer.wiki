@@ -8,7 +8,7 @@
   * And other things that affect code quality
 
 ## `Project location`
-[_`GitHub location for documentation`_](https://github.com/detekt/detekt)
+[_`Documentation`_](https://detekt.dev/)
 
 ## `Steps to add the Gradle`
 * Add to project-level build.gradle
