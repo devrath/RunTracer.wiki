@@ -13,15 +13,7 @@
 ## `Steps to add the Gradle`
 * Add to project-level build.gradle
 ```kotlin
-dependencies {
-    classpath "io.gitlab.arturbosch.detekt:detekt-gradle-plugin:1.23.1"
-}
-```
-* Add plugin to module-level build.gradle
-```kotlin
-plugins {
-    id 'io.gitlab.arturbosch.detekt'
-}
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
 ```
 
 ## `How to run the plugin`
