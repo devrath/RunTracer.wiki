@@ -113,3 +113,12 @@ class DetektPlugin : Plugin<Project> {
 * **Step-4** Apply the plugin in the modules where it is needed `apply("runtracer.quality.dateKt")`
 
 
+## `Plugins that can be added`
+* DateKt plugin for formatting
+```kotlin
+detekt-formatting = { group = "io.gitlab.arturbosch.detekt", name = "detekt-formatting", version.ref = "detekt" }
+```
+* [Twitter plugin for composables](https://twitter.github.io/compose-rules/detekt/) \
+```kotlin
+detekt-twitter-compose = { module = "com.twitter.compose.rules:detekt", version.ref = "detekt-twitter-compose" }
+``` 
