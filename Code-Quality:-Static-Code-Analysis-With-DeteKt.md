@@ -114,7 +114,7 @@ class DetektPlugin : Plugin<Project> {
 
 
 ## `Plugins that can be added`
-* DateKt plugin for formatting`
+* DateKt plugin for formatting
 ```kotlin
 detekt-formatting = { group = "io.gitlab.arturbosch.detekt", name = "detekt-formatting", version.ref = "detekt" }
 ```
