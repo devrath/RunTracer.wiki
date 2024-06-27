@@ -15,6 +15,10 @@
 ```kotlin
 detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
 ```
+* Module level gradle script is added using the script below
+```kotlin
+detekt-formatting = { group = "io.gitlab.arturbosch.detekt", name = "detekt-formatting", version.ref = "detekt" }
+```
 
 ## `How to run the plugin`
 * In the terminal run the below command
