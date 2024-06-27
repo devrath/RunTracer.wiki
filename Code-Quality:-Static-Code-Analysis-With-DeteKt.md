@@ -31,4 +31,4 @@ plugins {
 ```
 
 ## `Useful projects for reference`
-* [Demo-App-Compose-News](https://github.com/Kaaveh/ComposeNews)
+* [`Demo-App-Compose-News`](https://github.com/Kaaveh/ComposeNews)
