@@ -29,3 +29,6 @@ plugins {
 ```kotlin
 ./gradlew detekt
 ```
+
+## `Useful projects for reference`
+* [Demo-App-Compose-News](https://github.com/Kaaveh/ComposeNews)
