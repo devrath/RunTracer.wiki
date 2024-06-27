@@ -110,9 +110,6 @@ class DetektPlugin : Plugin<Project> {
 }
 ```
 * **Step-3** Register the plugin in the convention gradle file same as for other plugins.
-* **Step-4** Apply the plugin in the modules where it is needed.
-```kotlin
-apply("runtracer.quality.dateKt")
-```
+* **Step-4** Apply the plugin in the modules where it is needed `apply("runtracer.quality.dateKt")`
 
 
