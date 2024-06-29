@@ -30,7 +30,26 @@
    pip install mkdocs-material
    ```
 
-6. **Create mkdocs website**:
+7. **Create mkdocs website**:
    ```sh
    mkdocs new .
    ```
+
+9. **Run the website**:
+   ```sh
+   mkdocs serve
+   ```
+
+   Output:
+   ```sh
+   INFO    -  Building documentation...
+   INFO    -  Cleaning site directory
+   INFO    -  Doc file 'static_analysis.md' contains an absolute link '/config/detekt/detekt.yml', it was left as is.
+   INFO    -  Documentation built in 0.03 seconds
+   INFO    -  [20:42:24] Watching paths for changes: 'docs', 'mkdocs.yml'
+   INFO    -  [20:42:24] Serving on http://127.0.0.1:8000/
+   INFO    -  [20:42:31] Browser connected: http://127.0.0.1:8000/
+   ```
+
+   Now paste `http://127.0.0.1:8000/` in your browser and enter
+
