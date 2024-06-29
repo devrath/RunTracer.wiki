@@ -14,3 +14,8 @@
    ```sh
    python3 -m venv venv
    ```
+
+4. **Activate it**: 
+   ```sh
+   source venv/bin/activate
+   ```
