@@ -1,4 +1,4 @@
-# `Install Python`
+# `Steps`
 
 1. **Install Python**: Run the following command to install Python via Homebrew:
    ```sh
@@ -30,3 +30,7 @@
    pip install mkdocs-material
    ```
 
+6. **Create mkdocs website**:
+   ```sh
+   mkdocs new .
+   ```
