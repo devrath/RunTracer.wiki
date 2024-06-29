@@ -19,3 +19,14 @@
    ```sh
    source venv/bin/activate
    ```
+
+5. **Check it python is installed**:
+   ```sh
+   pip --version
+   ```
+
+6. **Install mkdocs**:
+   ```sh
+   pip install mkdocs-material
+   ```
+
