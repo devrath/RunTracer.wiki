@@ -53,3 +53,10 @@
 
    Now paste `http://127.0.0.1:8000/` in your browser and enter
 
+# `Install Material`
+_**Edit the mkdocs.yml**_ 
+```sh
+site_name: My Docs
+theme:
+  name: material
+```
