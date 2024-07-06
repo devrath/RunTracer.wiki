@@ -10,28 +10,15 @@ class HttpClientFactory (
         return HttpClient(CIO) {
             // PLUGIN: Everything related to parsing
             install(ContentNegotiation) {
-                // We are using kotlinX Serialization, But we can use MOSHI, GSON with appropriate dependencies
-                json(
-                    json = Json {
-                        // If there are fields in json that are not in model object, We ignore it on parsing
-                        ignoreUnknownKeys = true
-                    }
-                )
+              // CODE IMPLEMENTATION
             }
             // PLUGIN: Logging Everything related to logging
             install(Logging) {
-                logger = object : Logger {
-                    override fun log(message: String) {
-                        // Whenever KTOR tries to log something, It will pick it up and pass it into Timber to log it.
-                        Timber.d(message)
-                    }
-                }
-                level = LogLevel.ALL
+                // CODE IMPLEMENTATION
             }
             // PLUGIN: We can configure every single request looks like, It is similar to Intercepts in okhttp
             defaultRequest {
-                contentType(ContentType.Application.Json)
-                header("x-api-key", BuildConfig.API_KEY)
+                // CODE IMPLEMENTATION
             }
             // PLUGIN: Here we set up the refresh mechanism for the tokens
             install(Auth) {
@@ -40,10 +27,10 @@ class HttpClientFactory (
                     // How the tokens look like: In our case we get from local storage
                     // Ktor attach to every single request
                     loadTokens {
-                        val info = sessionStorage.get()
+                        // Get token from local storage
                         BearerTokens(
-                            accessToken = info?.accessToken ?: "",
-                            refreshToken = info?.refreshToken ?: ""
+                            accessToken = // Add access token
+                            refreshToken = // Add refresh token
                         )
                     }
                     // Refresh token is called when the access token is expired
@@ -53,28 +40,14 @@ class HttpClientFactory (
                          * and here we can call the refresh token and get the new token
                          */
 
-                        val info = sessionStorage.get()
                         // Call the refresh token API and get the response
-                        val response = client.post<AccessTokenRequest, AccessTokenResponse>(
-                            route = "/accessToken",
-                            body = AccessTokenRequest(
-                                refreshToken = info?.refreshToken ?: "",
-                                userId = info?.userId ?: ""
-                            )
-                        )
-
+                        
                         if(response is Result.Success) {
-                            val newAuthInfo = AuthInfo(
-                                accessToken = response.data.accessToken,
-                                refreshToken = info?.refreshToken ?: "",
-                                userId = info?.userId ?: ""
-                            )
-                            // Save the new tokens
-                            sessionStorage.set(newAuthInfo)
+                            
                             // Now attach the new tokens to the new request
                             BearerTokens(
-                                accessToken = newAuthInfo.accessToken,
-                                refreshToken = newAuthInfo.refreshToken
+                                accessToken = // Add from Api
+                                refreshToken = // Add from Api
                             )
                         } else {
                             // If response is failure, Then set to a empty one so failure is sent by API
