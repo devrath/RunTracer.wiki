@@ -99,3 +99,59 @@ private fun RunTracerTextFieldPreview() {
   <system-err><![CDATA[]]></system-err>
 </testsuite>
 ```
+
+# `Advantages of Using Compose Native Testing in Android Kotlin Snapshot Testing`
+
+1. **Native Integration**:
+   - **Advantage**: Compose native testing integrates seamlessly with Jetpack Compose.
+   - **Benefit**: Provides a more natural and idiomatic way to test Compose UI components.
+
+2. **Live Updates**:
+   - **Advantage**: Allows testing of live updates and state changes within the Composables.
+   - **Benefit**: Ensures that dynamic content and interactions are accurately tested.
+
+3. **Granular Control**:
+   - **Advantage**: Offers fine-grained control over UI states and events.
+   - **Benefit**: Enables thorough testing of different UI states and user interactions.
+
+4. **Composable Preview**:
+   - **Advantage**: Supports the `@Preview` annotation for testing UI directly in the IDE.
+   - **Benefit**: Facilitates quick visual verification of UI components without running the full application.
+
+5. **Unified Development and Testing**:
+   - **Advantage**: Uses the same language and tools for both development and testing.
+   - **Benefit**: Simplifies the learning curve and improves developer productivity.
+
+6. **Composable-Specific Assertions**:
+   - **Advantage**: Provides assertions specific to Compose UI components.
+   - **Benefit**: Allows for more precise and meaningful assertions in tests.
+
+# `Disadvantages of Using Compose Native Testing in Android Kotlin Snapshot Testing`
+
+1. **Performance Overhead**:
+   - **Disadvantage**: Running tests in an emulator or on a physical device can be slower compared to JVM-based testing.
+   - **Impact**: Longer feedback loop for developers compared to tools like Paparazzi.
+
+2. **Resource Intensive**:
+   - **Disadvantage**: Requires emulators or physical devices, which can be resource-intensive.
+   - **Impact**: Increased complexity and cost for maintaining test infrastructure.
+
+3. **Flakiness**:
+   - **Disadvantage**: Tests can be flaky due to various factors like emulator/device performance and environmental differences.
+   - **Impact**: May lead to unreliable test results and increased maintenance effort.
+
+4. **Complex Setup**:
+   - **Disadvantage**: Setting up and maintaining test environments can be complex.
+   - **Impact**: Additional time and effort required for configuration and troubleshooting.
+
+5. **Dependency on Android Framework**:
+   - **Disadvantage**: Tests are dependent on the Android framework and its lifecycle.
+   - **Impact**: Makes tests less portable and harder to run outside the Android environment.
+
+6. **Limited to Compose**:
+   - **Disadvantage**: Only applicable to projects using Jetpack Compose.
+   - **Impact**: Not suitable for projects that still use XML-based layouts or hybrid projects.
+
+# `Conclusion`
+
+Compose native testing in Android Kotlin provides a powerful and integrated approach to testing Jetpack Compose UI components. It offers advantages in terms of native integration, live updates, and granular control over UI states. However, it also comes with challenges related to performance, resource requirements, and setup complexity. Balancing these factors is essential for effectively using Compose native testing in your snapshot testing strategy.
