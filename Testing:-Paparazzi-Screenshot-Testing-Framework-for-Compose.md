@@ -4,6 +4,12 @@
 * [`GitHub`](https://github.com/cashapp/paparazzi)
 * [`Web-Site`](https://cashapp.github.io/paparazzi/)
 
+# `Commands`
+| Description              | Module                               | Command                              |
+|--------------------------|--------------------------------------|--------------------------------------|
+| Generating Screenshots   | core:presentation:designsystem       | `./gradlew core:presentation:designsystem:recordPaparazziDebug` |
+| Validating Screenshots   | core:presentation:designsystem       | `./gradlew core:presentation:designsystem:verifyPaparazziDebug` |
+
 # `How to integrate the library`
 #### `Step-1`- `Add the dependencies in config`
 ```kotlin
@@ -72,6 +78,16 @@ class Pixel6ProTest {
     } }
 }
 ```
+# `Where the snapshots are generated`
+<img width="410" alt="Screenshot 2024-07-07 at 11 55 50 AM" src="https://github.com/devrath/RunTracer/assets/1456191/ba88af0d-661c-46fb-aa2e-b93aa3ae4e89">
+
+# `Where the Output are generated`
+```kotlin
+> Task :core:presentation:designsystem:testDebugUnitTest
+See the Paparazzi report at: file:///Users/devrathad/Documents/Personal/github/RunTracer/Code/core/presentation/designsystem/build/reports/paparazzi/debug/index.html
+```
+<img width="387" alt="Screenshot 2024-07-07 at 11 58 14 AM" src="https://github.com/devrath/RunTracer/assets/1456191/58cf07af-e304-4e9b-a1a3-0899b92b3e35">
+
 
 
 
