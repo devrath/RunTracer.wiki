@@ -1,3 +1,20 @@
+## `Testing individual composables`
+* Instrumentation testing for individual composables in Jetpack Compose provides a robust framework for ensuring UI correctness, improving code quality, facilitating refactoring, and enhancing the user experience. 
+* By automating these tests, you can save time, reduce manual effort, and maintain a high standard of reliability and performance in your Android applications.
+
+## `Dependencies`
+```kotlin
+dependencies {
+    // For Android Instrumentation tests
+    androidTestImplementation 'androidx.test:runner:1.4.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+    
+    // For Compose testing
+    androidTestImplementation 'androidx.compose.ui:ui-test-junit4:1.0.0'
+    debugImplementation 'androidx.compose.ui:ui-test-manifest:1.0.0'
+}
+```
+
 ## `Approach`
 * We shall use two classes one for test and another as robot.
 * Thus we shall use the `ROBOT PATTERN`.
