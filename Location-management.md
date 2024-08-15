@@ -9,6 +9,15 @@
 | 
 |--- `app`(module)
 |
+|--- `core`(module)
+|      |   
+|      |-- `data`(module)    
+|      |-- `domain`(module)
+|      |      |
+|      |      |---`Location`(folder)
+|      |
+|      |-- `presentation`(module)
+|
 |--- `Run`(module)
 |      |
 |      |--- `Data` (module)
@@ -21,6 +30,9 @@
 * We add an `interface` named `LocationObserver.kt` in the `run-domain` layer.
 * We have the `Location-module` where we have the code that fetches the location data from the Android system. 
 * We implement the `interface` called `LocationObserver.kt` in the class `AndroidLocationObserver.kt` located in `Location-module`.
-
-
+* The `location folder` containing the `app-->core-->domain-->location` will have location-module related `data model` classes.
+* The `location-module` will have a dependency of `core-domain` and `run-domain` modules. 
+* The `domain-module` of the `run-module` will have another class called `RunningTracker`.
+  * This class will have the responsibility to switch on and off the location services.
+  * Also we inject the interface `LocationObserver.kt` in the `RunTracker.kt` class.
 
